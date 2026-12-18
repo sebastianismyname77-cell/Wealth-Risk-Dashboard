@@ -1,0 +1,7 @@
+# Files Git should ignore (never upload to GitHub)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.streamlit/secrets.toml

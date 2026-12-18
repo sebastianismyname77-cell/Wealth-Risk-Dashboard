@@ -1,0 +1,6 @@
+# The extra Python toolboxes this app needs. Install them all at once with:
+#   pip install -r requirements.txt
+streamlit>=1.50
+yfinance>=0.2.50
+pandas>=2.2
+plotly>=5.24
